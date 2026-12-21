@@ -6,4 +6,8 @@ https://www.google.com/intl/en_in/chrome/ very serious datasets theft in the pre
 
 https://www.google.com/maps/ manhandling the previous link beyond permissible administrative rights redirecting or circular navigation off the destination from origin path needs to be corrected 
 
+https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2 the previous link cannot be read by its anywhere else instance except for the user instance and me 
+
+https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.user previous link cannot be read by its anywhere else instance except for the user instance and me
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
