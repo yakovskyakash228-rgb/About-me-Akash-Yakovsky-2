@@ -10,4 +10,6 @@ https://play.google.com/store/apps/details?id=com.google.android.apps.authentica
 
 https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.user previous link cannot be read by its anywhere else instance except for the user instance and me
 
+https://www.google.com/maps/ reference picture sets replaced with decent low illumination Sirius standard non violent highly educated perspective picture sets
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
