@@ -18,4 +18,6 @@ https://www.bing.com/maps redesign and development of Sirius standards
 
 https://www.meta.com/ redesign and development to Sirius standards 
 
+a comprehensive website for each country and territory and intergovernmental organization under my administration and governance in the following format https://www.country.akashy/ or https://www.territory.akashy/ or https://www.intergovernmentalorganization.akashy/ designed commissioned operationalized and maintained 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
