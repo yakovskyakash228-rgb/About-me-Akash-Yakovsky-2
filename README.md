@@ -16,4 +16,6 @@ https://www.google.com/maps/ redesign and development to Sirius standards
 
 https://www.bing.com/maps redesign and development of Sirius standards 
 
+https://www.meta.com/en-gb/ redesign and development to Sirius standards 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
