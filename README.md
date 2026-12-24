@@ -14,4 +14,6 @@ https://www.google.com/maps/ reference picture sets replaced with decent low ill
 
 https://www.google.com/maps/ redesign and development to Sirius standards 
 
+https://www.bing.com/maps redesign and development of Sirius standards 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
