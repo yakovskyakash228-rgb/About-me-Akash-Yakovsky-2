@@ -12,4 +12,6 @@ https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.
 
 https://www.google.com/maps/ reference picture sets replaced with decent low illumination Sirius standard non violent highly educated perspective picture sets
 
+https://www.google.com/maps/ redesign and development to Sirius standards 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
