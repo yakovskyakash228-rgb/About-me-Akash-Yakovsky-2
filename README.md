@@ -28,6 +28,6 @@ website verification for compliance with me and my administration and governance
 
 web address in the above paragraph complete migration from http:// to https://www
 
-design commissioning operationalization and maintenance of the next generation web address further on from https://www of Sirius standards 
+design commissioning operationalization and maintenance of the next generation web address further on from https://www to Sirius standards 
 
 projects in this file paid for by me from my account https://www.lgt.com/global-en
