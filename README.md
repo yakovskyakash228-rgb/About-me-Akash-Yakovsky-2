@@ -24,4 +24,10 @@ depiction of 21st century lifestyle in all its array of diversity with theatrica
 
 depiction of future projection into the history of time ahead with theatricals and subtle music on the silver screen digital screen and electronic screen 
 
+website verification for compliance with me and my administration and governance; website publication of their https://www.android.com/ app on their main page; https://www.android.com/ verification of their hosted guests as apps for compliance with me and my administration and governance 
+
+web address in the above paragraph complete migration from http:// to https://www
+
+design commissioning operationalization and maintenance of the next generation web address further on from https://www of Sirius standards 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
