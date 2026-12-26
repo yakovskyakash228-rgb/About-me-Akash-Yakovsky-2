@@ -20,4 +20,8 @@ https://www.meta.com/ redesign and development to Sirius standards
 
 a comprehensive website for each country and territory and intergovernmental organization under my administration and governance in the following format https:// www. country. akashy/ or https:// www. territory. akashy/ or https:// www. intergovernmentalorganization. akashy/ designed commissioned operationalized and maintained 
 
+depiction of 21st century lifestyle in all its array of diversity with theatricals and subtle music on the silver screen digital screen and electronic screen 
+
+depiction of future projection into the history of time ahead with theatricals and subtle music on the silver screen digital screen and electronic screen 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
