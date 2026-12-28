@@ -40,7 +40,7 @@ banking and financial institutions debits and credits online clearance by pro me
 
 ride hailing intrusion by a third party elimination 
 
-telecommunications intrusion elimination 
+pro me and my administration and governance telecommunications intrusion elimination 
 
 traffic flow and surface transit system standardization to Sirius standards 
 
