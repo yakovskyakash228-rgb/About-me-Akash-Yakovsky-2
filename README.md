@@ -34,7 +34,7 @@ design commissioning operationalization and maintenance of the next generation w
 
 depiction of future projection into the history of time ahead in writing with subtleness and humour and no violence or hard physiological ideas 
 
-web design in a way in which there's no unnecessary visitation when moving forth and back from the homepage of a website to its different sections 
+web design in such a way in which there's no unnecessary visitation when moving forth and back from the homepage of a website to its different sections 
 
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
