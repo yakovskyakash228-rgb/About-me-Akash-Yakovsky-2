@@ -35,3 +35,7 @@ design commissioning operationalization and maintenance of the next generation w
 depiction of future projection into the history of time ahead in writing with subtleness and humour and no violence or hard physiological ideas 
 
 projects in this file paid for by me from my account https://www.lgt.com/global-en
+
+this file is now my diplomatic file 
+
+above paragraph paid for from my account https://www.lgt.com/global-en
