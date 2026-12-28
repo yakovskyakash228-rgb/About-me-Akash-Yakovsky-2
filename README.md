@@ -30,4 +30,8 @@ web address in the above paragraph complete migration from http:// to https://ww
 
 design commissioning operationalization and maintenance of the next generation web address further on from https://www to Sirius standards 
 
+21st century lifestyle depiction in writing with subtleness and humour and no violence or hard physiological ideas
+
+depiction of future projection into the history of time ahead in writing with subtleness and humour and no violence or hard physiological ideas 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
