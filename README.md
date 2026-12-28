@@ -38,6 +38,8 @@ web design in such a way in which there's no unnecessary visitation when moving 
 
 banking and financial institutions debits and credits online clearance by pro me and my administration and governance intelligence analysis and passage of clearance timeframe reduction to 0.25 milliseconds in all countries and territories under my administration and governance 
 
+ride hailing intrusion by a third party elimination 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
