@@ -36,6 +36,8 @@ depiction of future projection into the history of time ahead in writing with su
 
 web design in such a way in which there's no unnecessary visitation when moving forth and back from the homepage of a website to its different sections 
 
+banking and financial institutions debits and credits online clearance by pro me and my administration and governance intelligence analysis and passage of clearance timeframe reduction to 0.25 milliseconds in all countries and territories under my administration and governance 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
