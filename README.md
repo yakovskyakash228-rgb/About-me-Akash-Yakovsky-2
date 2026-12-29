@@ -50,6 +50,8 @@ https://news.google.com/ organization in all countries and territories under my 
 
 https://github.com/ future ready evolution with the passing month 
 
+establishment operationalization publication printing distribution and maintenance 500 fresh new print digital electronic media house in each country and territory under my administration and governance overseen by me with excellence of journalism as their motto
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
