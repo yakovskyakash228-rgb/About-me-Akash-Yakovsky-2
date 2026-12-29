@@ -56,6 +56,8 @@ establishment operationalization publication printing distribution and maintenan
 
 above paragraph done by pro me and my administration and governance credentials holders at the borders or water bodies on either side of the border or the water body and in the water body international police force, which previous clause is now brought into my administration and governance as a fresh new intergovernmental organisation (details about the last clause in this paragraph to be added in by me in a day or two) and not by spicejet or indigo or Ryanair etc passing off as border check officials which they are not 
 
+elimination of the self issued or issued by someone in a Xerox shop or printing press etc passports and other identity cards in all countries and territories under my administration and governance 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
