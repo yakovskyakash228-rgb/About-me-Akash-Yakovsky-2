@@ -46,6 +46,8 @@ traffic flow and surface transit system standardization to Sirius standards
 
 https://www.android.com/ perfection and further evolution to meet my and my administration and governance rising challenges 
 
+https://news.google.com/ organization in all countries and territories under my administration and governance as a single instance with a tab each for news from each country and territory under my administration and governance 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
