@@ -44,6 +44,8 @@ pro me and my administration and governance telecommunications intrusion elimina
 
 traffic flow and surface transit system standardization to Sirius standards 
 
+https://www.android.com/ perfection and further evolution to meet my and my administration and governance rising challenges 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
