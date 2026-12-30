@@ -62,6 +62,8 @@ kindergarten school like environment provision for girl children of ages 3 to 4 
 
 provision of clothing and linen educational needs and supplies nutrition school environment and home environment and allied services to / in the above paragraph 
 
+https://ubuntu.com/ future ready evolution by the passing fortnight 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
