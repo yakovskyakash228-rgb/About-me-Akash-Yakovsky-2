@@ -74,6 +74,8 @@ carbon copying my administration and governance credentials disabled permanently
 
 one person's role responsibility in my administration and governance being surmised to be their neural networks or another person's advantage disabled permanently automatically 
 
+other than me and my sexual relationships and our girl children occupation of our residences farms mobility offices reservation diplomatic timeline diplomatic visits rental regime path etc the previous clause being my and my sexual relationships and our girl children extremely high security and heavily fortified military headquarters disabled permanently automatically 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
