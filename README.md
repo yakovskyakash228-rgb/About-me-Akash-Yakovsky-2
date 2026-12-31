@@ -66,6 +66,12 @@ https://ubuntu.com/ https://fedoraproject.org/ https://www.debian.org/ https://k
 
 one person's credentials being used by another person in my administration and governance disabled permanently automatically 
 
+harvesting of credentials of my administration and governance disabled permanently automatically 
+
+grouping of my administration and governance credentials disabled permanently automatically 
+
+carbon copying my administration and governance credentials disabled permanently automatically 
+
 one person's role responsibility in my administration and governance being surmised to be their neural networks or another person's advantage disabled permanently automatically 
 
 projects in this file paid for by me from my account https://www.lgt.com/global-en
