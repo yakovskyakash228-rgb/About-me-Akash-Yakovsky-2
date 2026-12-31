@@ -62,9 +62,11 @@ kindergarten school like environment provision for girl children of ages 3 to 4 
 
 provision of clothing and linen educational needs and supplies nutrition school environment and home environment and allied services to / in the above paragraph 
 
-https://ubuntu.com/ future ready evolution by the passing fortnight 
+https://ubuntu.com/ https://fedoraproject.org/ https://www.debian.org/ https://kde.org/ https://weblate.org/en/ https://gitlab.gnome.org/ https://invent.kde.org/ https://www.gnome.org/ https://about.gitlab.com/ https://wikimediafoundation.org/ future ready evolution by the passing week 
 
 one person's credentials being used by another person in my administration and governance disabled permanently automatically 
+
+one person's role responsibility in my administration and governance being surmised to be their neural networks or another person's advantage disabled permanently automatically 
 
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
