@@ -64,6 +64,8 @@ provision of clothing and linen educational needs and supplies nutrition school 
 
 https://ubuntu.com/ future ready evolution by the passing fortnight 
 
+one person's credentials being used by another person in my administration and governance disabled permanently automatically 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
