@@ -86,6 +86,8 @@ https://play.google.com/store/apps/details?id=com.azure.authenticator https://pl
 
 one person ownership of more than one fully online digital identity in any country or territory under my administration and governance disabled permanently automatically 
 
+one person using another person's fully online digital identity in any country or territory under my administration and governance disabled permanently automatically 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
