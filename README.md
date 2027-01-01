@@ -84,6 +84,8 @@ other than me and my sexual relationships and our girl children occupation of ou
 
 https://play.google.com/store/apps/details?id=com.azure.authenticator https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2 https://messages.google.com/ https://www.android.com/ cannot be read by their anywhere else instance except for the user instance and me 
 
+one person ownership of more than one fully online digital identity in any country or territory under my administration and governance disabled permanently automatically 
+
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
 this file is now my diplomatic file 
