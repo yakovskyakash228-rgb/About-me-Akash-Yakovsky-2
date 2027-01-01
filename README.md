@@ -64,6 +64,8 @@ provision of clothing and linen educational needs and supplies nutrition school 
 
 creation of and making available play items play environment play scope in social and family space play space play time outdoor play (play type being non digital non electronic non analogue) for the above 2 paragraphs 
 
+non exposure of the above 3 paragraphs to social family cultural religious reality and political ideology and vagaries or typical intricacies and naive difficulties of the landscape and the universe which previous clause is in the process of correction by me 
+
 https://ubuntu.com/ https://fedoraproject.org/ https://www.debian.org/ https://kde.org/ https://weblate.org/en/ https://gitlab.gnome.org/ https://invent.kde.org/ https://www.gnome.org/ https://about.gitlab.com/ https://wikimediafoundation.org/ future ready evolution by the passing week 
 
 one person's credentials being used by another person in my administration and governance disabled permanently automatically 
