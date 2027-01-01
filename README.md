@@ -66,6 +66,8 @@ https://ubuntu.com/ https://fedoraproject.org/ https://www.debian.org/ https://k
 
 one person's credentials being used by another person in my administration and governance disabled permanently automatically 
 
+my administration and governance credentials being used by someone else disabled permanently automatically 
+
 harvesting of credentials of my administration and governance disabled permanently automatically 
 
 grouping of my administration and governance credentials disabled permanently automatically 
