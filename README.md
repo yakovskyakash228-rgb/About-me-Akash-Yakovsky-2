@@ -76,7 +76,7 @@ one person's role responsibility in my administration and governance being surmi
 
 other than me and my sexual relationships and our girl children occupation of our residences farms mobility offices reservation diplomatic timeline diplomatic visits rental regime path etc enclaves to the outer periphery from the innermost safe the previous clause being my and my sexual relationships and our girl children extremely high security and heavily fortified military headquarters disabled permanently automatically 
 
-https://play.google.com/store/apps/details?id=com.azure.authenticator https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2 cannot be read by their anywhere else instance except for the user instance and me 
+https://play.google.com/store/apps/details?id=com.azure.authenticator https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2 https://messages.google.com/ cannot be read by their anywhere else instance except for the user instance and me 
 
 projects in this file paid for by me from my account https://www.lgt.com/global-en
 
