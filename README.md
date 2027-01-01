@@ -62,6 +62,8 @@ kindergarten school like environment provision for girl children of ages 3 to 4 
 
 provision of clothing and linen educational needs and supplies nutrition school environment and home environment and allied services to / in the above paragraph 
 
+creation of and making available play items play environment play scope in social and family space play space play time outdoor play (play type being non digital non electronic non analogue) for the above 2 paragraphs 
+
 https://ubuntu.com/ https://fedoraproject.org/ https://www.debian.org/ https://kde.org/ https://weblate.org/en/ https://gitlab.gnome.org/ https://invent.kde.org/ https://www.gnome.org/ https://about.gitlab.com/ https://wikimediafoundation.org/ future ready evolution by the passing week 
 
 one person's credentials being used by another person in my administration and governance disabled permanently automatically 
