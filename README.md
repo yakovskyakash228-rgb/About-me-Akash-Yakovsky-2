@@ -66,6 +66,8 @@ creation of and making available play items play environment play scope in socia
 
 non exposure of the above 3 paragraphs to social family cultural religious reality and political ideology and vagaries or typical intricacies and naive difficulties of the landscape and the universe problems with respect to the biological raising families trees of the above 3 paragraphs perspective opinion or social disposition which previous clause is in the process of correction by me 
 
+essence of teaching and giving learning and play exposure to girl children in the above 4 paragraphs in their mother tongue with father's native language being one subject of learning so that the idea of mother mothering the girl child from age 0 gets carried on resulting in good learning experience at the educational institution 
+
 https://ubuntu.com/ https://fedoraproject.org/ https://www.debian.org/ https://kde.org/ https://weblate.org/en/ https://gitlab.gnome.org/ https://invent.kde.org/ https://www.gnome.org/ https://about.gitlab.com/ https://wikimediafoundation.org/ future ready evolution by the passing week 
 
 one person's credentials being used by another person in my administration and governance disabled permanently automatically 
